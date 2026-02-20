@@ -77,3 +77,39 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+@mixin full-vw-centered-line(
+  $property: top,
+  $left: 50%,
+  $right: auto,
+  $translate: -50%
+) {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: $left;
+    right: $right;
+    #{$property}: 0;
+    translate: $translate;
+    width: 100vw;
+    height: 1px;
+    background-color: var(--color-gray);
+  }
+}
+
+@mixin clickable-area {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    content: '';
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 44px;
+    height: 44px;
+  }
+}
