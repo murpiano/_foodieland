@@ -13,6 +13,7 @@ export default (props) => {
       aria-label={title}
       title={title}
       {...extraAttrs}
+      data-js-mobile-menu-burger-button=''
     >
       <svg
         className="burger-button__svg"
