@@ -1,0 +1,16 @@
+.soc1als {
+  &__list {
+    display: flex;
+    column-gap: 40px;
+
+    @include laptop {
+      column-gap: 20px;
+    }
+  }
+
+  &__link {
+    @include square(24px);
+    @include flex-center();
+    @include clickable-area();
+  }
+}

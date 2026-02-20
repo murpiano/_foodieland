@@ -1,84 +1,57 @@
 .header {
-  padding-block: 20px;
-  background-color: var(--color-gray);
+  @include full-vw-centered-line(bottom);
+
+  padding-block: #{fluid(32, 16)};
 
   &__inner {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    display: flex;
     align-items: center;
-    column-gap: 16px;
-
-    @include tablet {
-      display: flex;
-      justify-content: space-between;
-    }
-  }
-
-  &__overlay-menu-dialog {
-    position: fixed;
-    inset: 0;
-    flex-direction: column-reverse;
-    justify-content: start;
-    row-gap: 16px;
-    width: 100%;
-    height: 100%;
-    padding: var(--container-padding-x);
-    background-color: var(--color-gray);
-    border: none;
-
-    @include tablet-above {
-      display: contents;
-    }
-
-    @include tablet {
-      &[open] {
-        display: flex;
-      }
-    }
+    justify-content: space-between;
+    column-gap: 30px;
   }
 
   &__menu {
-    @include tablet {
-      overflow-y: auto;
+    @include mobile {
+      position: fixed;
+      inset: 0;
+      background-color: var(--color-white);
+      z-index: var(--layer-mobile-menu);
       display: flex;
+      flex-direction: column;
       justify-content: center;
-      height: 100%;
-      border-radius: 0;
+      transition-duration: var(--transition-duration);
+
+      &:not(.is-active) {
+        @include hide;
+      }
     }
 
     &-list {
       display: flex;
       align-items: center;
-      column-gap: 6px;
+      column-gap: fluid-to-laptop(40, 0);
 
-      @include tablet {
+      @include mobile {
         flex-direction: column;
-        row-gap: 16px;
-        margin-block: auto;
+        padding-block: 30px;
+        overflow-y: auto;
       }
     }
 
     &-link {
-      padding: 14px 20px;
-      color: var(--color-white);
-
-      &.is-active {
-        text-decoration: underline;
-      }
+      padding-inline: 10px;
+      min-height: 44px;
+      align-items: center;
     }
   }
 
-  &__actions {
-    display: flex;
-    align-items: center;
-    column-gap: 10px;
-
-    @include tablet-above {
-      justify-content: end;
+  &__soc1als {
+    @include mobile {
+      margin-left: auto;
     }
   }
 
   &__burger-button {
-    position: relative;
+    z-index: var(--layer-mobile-menu);
   }
 }
