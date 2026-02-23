@@ -1,0 +1,73 @@
+.hero-card {
+  display: grid;
+  grid-template-columns: 48.4375% 1fr;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    padding: fluid(50, 20);
+    background-color: var(--color-secondary);
+  }
+
+  &__image {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__badge {
+    position: absolute;
+    left: calc(100% - 50px);
+    top: 50px;
+    width: 150px;
+    aspect-ratio: 1;
+  }
+
+  &__category {
+    display: flex;
+    align-self:start;
+    align-items: center;
+    column-gap: 12px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    filter: drop-shadow(var(--drop-shadow));
+  }
+
+  &__title {
+    &:not(:last-child) {
+      margin-bottom: 24px;
+    }
+    line-height: normal;
+    letter-spacing: -2.56px;
+  }
+
+  &__description {
+    line-height: 1.75;
+    color: var(--color-gray-600);
+    &:not(:last-child) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__tags {
+    &:not(:last-child) {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 16px;
+    margin-top: auto;
+  }
+
+  &__button {
+    min-width: 200px;
+  }
+}

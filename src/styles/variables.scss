@@ -1,13 +1,16 @@
 :root {
   --color-white: #ffffff;
   --color-black: #000000;
-  --color-gray: rgb(0 0 0 / 0.1);
+  --color-gray-100: rgb(0 0 0 / 0.1);
+  --color-gray-50: rgb(0 0 0 / 0.05);
+  --color-gray-600: rgb(0 0 0 / 0.6);
   --color-accent: #ff6363;
-
+  --color-secondary: #e7fafe;
 
   --gradient: linear-gradient(180deg, rgba(231, 249, 253, 0) 0%, #e7f9fd 100%);
+  --drop-shadow: 10px 20px 40px rgba(41, 64, 70, 0.1);
 
-  --border: 1px solid var(--color-gray);
+  --border: 1px solid var(--color-gray-100);
 
   --border-radius-xs: 8px;
   --border-radius-s: 16px;
@@ -18,8 +21,9 @@
 
   --container-width: #{$container-desktop-width}px;
   --container-padding-x: 16px;
+  --section-padding-y: 80px;
 
   --transition-duration: 0.2s;
 
-  --layer-mobile-menu:100;
+  --layer-mobile-menu: 100;
 }
