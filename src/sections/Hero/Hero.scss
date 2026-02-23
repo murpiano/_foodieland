@@ -1,3 +1,22 @@
 .hero {
-  padding-block: 50px;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 35px var(--container-padding-x) var(--section-padding-y);
+
+  &__slider-item {
+    max-width: var(--container-width);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    margin:-15px;
+  }
+
+  .swiper-slide {
+    transition: transform 0.8s ease;
+    transform: scale(0.9) !important;
+
+    &-active {
+      transform: scale(1) !important;
+          border-radius: var(--border-radius-m);
+    }
+  }
 }
