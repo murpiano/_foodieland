@@ -3,20 +3,33 @@
   margin-inline: auto;
   padding: 35px var(--container-padding-x) var(--section-padding-y);
 
-  &__slider-item {
-    max-width: var(--container-width);
-    border-radius: var(--border-radius);
-    overflow: hidden;
-    margin:-15px;
+  @include mobile-s {
+    .swiper-wrapper {
+      transform: scale(0.9);
+    }
   }
-
   .swiper-slide {
+    max-width: var(--container-width);
+    overflow: hidden;
+    margin-inline: -15px;
+    border-radius: var(--border-radius);
     transition: transform 0.8s ease;
     transform: scale(0.9) !important;
 
+    @include laptop {
+      max-width: calc(100% - fluid(150, -40));
+      margin-inline: fluid(-15, -10);
+    }
+
+    @include mobile {
+      max-width: calc(100% - fluid(150, 30));
+      margin-inline: fluid(-10, -5);
+    }
+
     &-active {
       transform: scale(1) !important;
-          border-radius: var(--border-radius-m);
+      border-radius: var(--border-radius-m);
+      padding-inline: 1px;
     }
   }
 }
