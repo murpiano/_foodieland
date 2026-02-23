@@ -3,11 +3,7 @@
   margin-inline: auto;
   padding: 35px var(--container-padding-x) var(--section-padding-y);
 
-  @include mobile-s {
-    .swiper-wrapper {
-      transform: scale(0.9);
-    }
-  }
+  
   .swiper-slide {
     max-width: var(--container-width);
     overflow: hidden;

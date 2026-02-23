@@ -39,12 +39,15 @@
       left: auto;
       bottom: calc(100% - 50px);
     }
+
     @include laptop {
       width: fluid(150, 50);
     }
 
     @include mobile {
-      width: 100px;
+      right: fluid(50, 10);
+      width: fluid(100, 70);
+      bottom: calc(100% - 30px);
     }
   }
 
