@@ -1,0 +1,25 @@
+.author-card {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+
+  &__image {
+    border-radius: 50px;
+    overflow: hidden;
+  }
+
+  &__body {
+    display: grid;
+    row-gap: 8px;
+  }
+
+  &__name {
+    font-weight: 700;
+  }
+
+  &__time {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-gray-600);
+  }
+}
