@@ -1,5 +1,5 @@
 import HeroCard from '@/components/HeroCard';
-import Swiper from '@/components/Slider';
+import Slider from '@/components/Slider';
 import './Hero.scss';
 
 export default () => {
@@ -64,18 +64,18 @@ export default () => {
       imgSrc: 'src/assets/images/chicken.jpg',
     },
   ];
-  const slideComponentPropsCorrect = sliderProps.loop ? addSlidesUtil() : slideComponentProps;
+
 
   return (
     <section
       className='hero'
       aria-labelledby='hero-title'
     >
-      <Swiper
+      <Slider
         className='hero__slider'
         sliderProps={sliderProps}
         slideComponentName={slideComponentName}
-        slideComponentProps={slideComponentPropsCorrect}
+        slideComponentProps={slideComponentProps}
       />
     </section>
   );

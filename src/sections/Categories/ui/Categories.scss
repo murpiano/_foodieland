@@ -1,3 +1,13 @@
 .categories {
-  
+
+  &__slider {
+
+    width: calc(100vw - var(--container-padding-x) * 2) !important;
+
+
+    &-item {
+      margin-inline: auto;
+      padding-inline: var(--container-padding-x);
+    }
+  }
 }

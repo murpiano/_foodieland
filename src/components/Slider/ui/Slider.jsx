@@ -1,9 +1,21 @@
-import clsx from 'clsx';
-import 'swiper/css';
-import './Slider.scss';
+import clsx from 'clsx'
+import 'swiper/css'
+import './Slider.scss'
 
 export default (props) => {
-  const { className, sliderProps, slideComponentName:Component, slideComponentProps=[]  } = props;
+  const {
+    className,
+    sliderProps,
+    slideComponentName: Component,
+    slideComponentProps = [],
+  } = props
+
+  const addSlidesUtil = () =>    slideComponentProps.length >= 6
+      ? slideComponentProps
+      : Array(6).fill(slideComponentProps).flat().slice(0, 6)
+  sliderProps.loop ? addSlidesUtil() : slideComponentProps
+
+  const slideComponentPropsCorrect = sliderProps.loop ? addSlidesUtil() : slideComponentProps;
 
   return (
     <div
@@ -12,7 +24,7 @@ export default (props) => {
       data-js-slider1={JSON.stringify({ ...slideComponentProps })}
     >
       <ul className={clsx('swiper-wrapper', `${className}-list`)}>
-        {slideComponentProps.map((slideProps, index) => {
+        {slideComponentPropsCorrect.map((slideProps, index) => {
           return (
             <li
               className={clsx('swiper-slide', `${className}-item`)}
@@ -20,9 +32,9 @@ export default (props) => {
             >
               {Component && <Component {...slideProps} className={className} />}
             </li>
-          );
+          )
         })}
       </ul>
     </div>
-  );
-};
+  )
+}
