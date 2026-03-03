@@ -3,6 +3,7 @@ import Hero from '@/sections/Hero'
 import Recipes from '@/sections/Recipes/index.js'
 import Banner from '@/sections/Banner/index.js'
 import InstagramView from '@/sections/instagramView/index.js'
+import DailyRecipes from '@/sections/DailyRecipes/index.js'
 
 export const metadata = {
   title: 'Home',
@@ -16,6 +17,7 @@ export default () => {
       <Recipes />
       <Banner />
       <InstagramView />
+      <DailyRecipes />
     </>
   )
 }

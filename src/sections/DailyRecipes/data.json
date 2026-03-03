@@ -1,0 +1,82 @@
+[
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Snack" }
+    ],
+    "imgSrc": "src/assets/images/recipes/cheeseburger.jpg",
+    "isLike": true
+  },
+  {
+    "type": "recipe",
+    "title": "Fresh Lime Roasted Salmon with Ginger Sauce",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Fish" }
+    ],
+    "imgSrc": "src/assets/images/recipes/salmon.jpg",
+    "isLike": false
+  },
+  {
+    "type": "recipe",
+    "title": "Strawberry Oatmeal Pancake with Honey Syrup",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Breakfast" }
+    ],
+    "imgSrc": "src/assets/images/recipes/pancakes.jpg",
+    "isLike": false
+  },
+  {
+    "type": "recipe",
+    "title": "Fresh and Healthy Mixed Mayonnaise Salad",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Healthy" }
+    ],
+    "imgSrc": "src/assets/images/recipes/salad.jpg",
+    "isLike": true
+  },
+  {
+    "type": "recipe",
+    "title": "Chicken Meatballs with Cream Cheese",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Meat" }
+    ],
+    "imgSrc": "src/assets/images/recipes/meatballs.jpg",
+    "isLike": false
+  },
+  {
+    "type": "recipe",
+    "title": "Fruity Pancake with Orange & Blueberry",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Sweet" }
+    ],
+    "imgSrc": "src/assets/images/recipes/fruity-pancake.jpg",
+    "isLike": true
+  },
+  {
+    "type": "recipe",
+    "title": "The Best Easy One Pot Chicken and Rice",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Snack" }
+    ],
+    "imgSrc": "src/assets/images/recipes/chicken-rice.jpg",
+    "isLike": false
+  },
+  {
+    "type": "recipe",
+    "title": "The Creamiest Creamy Chicken and Bacon Pasta",
+    "tags": [
+      { "iconName": "timer", "label": "30 Minutes" },
+      { "iconName": "fork-knife", "label": "Noodles" }
+    ],
+    "imgSrc": "src/assets/images/recipes/pasta.jpg",
+    "isLike": false
+  }
+]
