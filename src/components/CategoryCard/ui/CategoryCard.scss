@@ -2,6 +2,12 @@
   --categoryCardImageOffsetTop: 50px;
 
   padding-top: var(--categoryCardImageOffsetTop);
+  cursor: pointer;
+
+  &:hover{
+    border-radius: var(--border-radius);
+    box-shadow: 15px 15px 5px var(--color-gray-alt);
+  }
 
   &__body {
     --categoryCardColorStart: color-mix(

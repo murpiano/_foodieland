@@ -3,12 +3,16 @@
   --color-black: #000000;
   --color-gray-100: rgb(0 0 0 / 0.1);
   --color-gray-50: rgb(0 0 0 / 0.05);
-  --color-gray-600: rgb(0 0 0 / 0.6);
+  --color-gray-600: rgb(0 0 0 / 0.60);
+  --color-gray-alt: #DBE2E5;
   --color-accent: #ff6363;
+  --color-accent-light: #dbe2e5;
   --color-secondary: #e7fafe;
+  --color-green: #357255;
 
   --gradient: linear-gradient(180deg, rgba(231, 249, 253, 0) 0%, #e7f9fd 100%);
   --drop-shadow: 10px 20px 40px rgba(41, 64, 70, 0.1);
+  --hover-shadow: 15px 15px 5px var(--color-gray-alt);
 
   --border: 1px solid var(--color-gray-100);
 

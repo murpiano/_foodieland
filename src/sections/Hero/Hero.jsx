@@ -1,12 +1,12 @@
-import HeroCard from '@/components/HeroCard';
-import Slider from '@/components/Slider';
-import './Hero.scss';
+import HeroCard from '@/components/HeroCard'
+import Slider from '@/components/Slider'
+import './Hero.scss'
 
 export default () => {
   const addSlidesUtil = () =>
     slideComponentProps.length >= 6
       ? slideComponentProps
-      : Array(6).fill(slideComponentProps).flat().slice(0, 6);
+      : Array(6).fill(slideComponentProps).flat().slice(0, 6)
 
   const sliderProps = {
     slidesPerView: 'auto',
@@ -20,8 +20,8 @@ export default () => {
     //   pauseOnMouseEnter: true,
     // },
     speed: 800,
-  };
-  const slideComponentName = HeroCard;
+  }
+  const slideComponentName = HeroCard
   const slideComponentProps = [
     {
       category: {
@@ -63,20 +63,16 @@ export default () => {
       },
       imgSrc: 'src/assets/images/chicken.jpg',
     },
-  ];
-
+  ]
 
   return (
-    <section
-      className='hero'
-      aria-labelledby='hero-title'
-    >
+    <section className="hero" aria-labelledby="hero-title">
       <Slider
-        className='hero__slider'
+        className="hero__slider"
         sliderProps={sliderProps}
         slideComponentName={slideComponentName}
         slideComponentProps={slideComponentProps}
       />
     </section>
-  );
-};
+  )
+}
