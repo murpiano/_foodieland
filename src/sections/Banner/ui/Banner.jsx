@@ -20,7 +20,9 @@ export default (props) => {
               minim
             </p>
           </div>
-          <Button href={'/'}>Learn More</Button>
+          <Button className="banner__button" href={'/'}>
+            Learn More
+          </Button>
         </div>
         <Image className="banner__image" src="/src/assets/images/q.png" />
       </div>
