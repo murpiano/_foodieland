@@ -7,7 +7,7 @@ export default (props) => {
     <a
       className="recipe-banner"
       href="/"
-      style={{ backgroundImage: `url('${imgSrc}')` }}
+      style={{ '--recipeBannerImg': `url('${imgSrc}')` }}
     >
       <img
         className="recipe-banner__title-image"

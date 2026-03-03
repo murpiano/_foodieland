@@ -1,6 +1,7 @@
 import Categories from '@/sections/Categories'
 import Hero from '@/sections/Hero'
 import Recipes from '@/sections/Recipes/index.js'
+import Banner from '@/sections/Banner/index.js'
 
 export const metadata = {
   title: 'Home',
@@ -12,6 +13,7 @@ export default () => {
       <Hero />
       <Categories />
       <Recipes />
+      <Banner />
     </>
   )
 }
