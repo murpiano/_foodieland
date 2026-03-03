@@ -1,5 +1,5 @@
 .subscribe {
-padding-block: var(--section-padding-y)
+padding-block: var(--section-padding-y);
 
   &__inner {
     display: flex;
@@ -25,7 +25,6 @@ padding-block: var(--section-padding-y)
 
   &__description {
     max-width: 620px;
-    color: var(--color-gray-600);
 
     &:not(:last-child) {
       margin-bottom: fluid(64, 24);
