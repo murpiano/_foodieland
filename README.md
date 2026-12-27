@@ -1,46 +1,48 @@
 # Foodieland
 
-<img src="docs/screenshot.jpg" width="100%" alt="Foodieland recipe-site layout in a browser">
+Русский&emsp;[English](README.en.md)
+
+<img src="docs/screenshot.jpg" width="100%" alt="Вёрстка сайта рецептов Foodieland в браузере">
 
 ---
 
-Foodieland is a recipe-site layout for the browser, built while I independently learned frontend markup from video tutorials. It is kept as a self-study project showing my practice with responsive layouts and reusable components.
+Foodieland – вёрстка сайта рецептов для браузера, выполненная при самостоятельном изучении фронтенда по видеоурокам. Проект показывает практику адаптивной вёрстки и переиспользуемых компонентов.
 
 [![CI](https://github.com/murpiano/_foodieland/actions/workflows/check.yml/badge.svg)](https://github.com/murpiano/_foodieland/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
 
-[What you can do](#what-you-can-do)&emsp;[How it works](#how-it-works)&emsp;[Install](#install)&emsp;[Testing](#testing)&emsp;[Rough edges](#rough-edges)
+[Возможности](#возможности)&emsp;[Как это работает](#как-это-работает)&emsp;[Установка](#установка)&emsp;[Проверка](#проверка)&emsp;[Ограничения](#ограничения)
 
-## What you can do
+## Возможности
 
-- Explore the recipe hero, category cards, recipe grid, and daily-picks layouts.
-- Try the carousels and the mobile navigation menu.
-- Inspect the sample subscription form and its masked input.
-- Browse the home page and the separate About page scaffold.
+- Главный экран с рецептом, карточки категорий, сетка рецептов и подборки дня.
+- Карусели и мобильное меню.
+- Пример формы подписки с маской ввода.
+- Главная страница и заготовка страницы About.
 
-## How it works
+## Как это работает
 
-### Learning background
+### Учебный контекст
 
-I built this project independently from a video tutorial in February–March 2026 to practise markup, responsive styling, and component composition. The layout is a tutorial exercise, not an original design; its text and photographs are sample content.
+Выполнен самостоятельно по видеоуроку в феврале–марте 2026 года для практики разметки, адаптивных стилей и композиции компонентов. Макет взят из учебного материала; тексты и фотографии приведены для примера.
 
-The project uses Aleksander Lamkov's [friendly-frontend-starter](https://github.com/AleksanderLamkov/friendly-frontend-starter). The starter's existing MIT license and copyright notice are preserved. This repository is a learning example, not a finished recipe service.
+Основа проекта – [friendly-frontend-starter](https://github.com/AleksanderLamkov/friendly-frontend-starter) Александра Ламкова. Исходная лицензия MIT и уведомление об авторских правах сохранены. Репозиторий представляет учебную работу, а не готовый сервис рецептов.
 
-### Static pages and reusable components
+### Статические страницы и переиспользуемые компоненты
 
-Minista turns JSX into static HTML at build time, without a client-side React application. Components and sections pair JSX with SCSS; recipe and category content comes from nearby JSON files. Small JavaScript modules handle the mobile menu, Swiper carousels, and an IMask input.
+Minista преобразует JSX в статический HTML при сборке, без клиентского приложения React. Компоненты и секции объединяют JSX и SCSS; данные рецептов и категорий находятся в соседних JSON-файлах. Небольшие модули JavaScript отвечают за мобильное меню, карусели Swiper и поле с маской IMask.
 
-The home page, About scaffold, and a 404 page live in `src/pages/`. There is no backend, account system, recipe search, or subscription delivery.
+Главная страница, заготовка About и страница 404 находятся в `src/pages/`. Серверной части, учётных записей, поиска рецептов и отправки подписок нет.
 
-## Install
+## Установка
 
-### For users
+### Для пользователей
 
-Run the project locally using the developer instructions below, then open the address printed by the development server. The interface and sample content are in English. Forms and navigation include unfinished tutorial elements.
+Запустите проект по инструкции ниже и откройте адрес сервера разработки. Интерфейс и примерные материалы на английском языке. В формах и навигации есть незавершённые учебные элементы.
 
-### For developers
+### Для разработчиков
 
-Use Node.js 22 and npm.
+Используйте Node.js 22 и npm.
 
 ```bash
 git clone https://github.com/murpiano/_foodieland.git
@@ -49,16 +51,16 @@ npm ci
 npm start
 ```
 
-The default development address is `http://localhost:5173/`. To build and preview:
+Адрес сервера разработки по умолчанию – `http://localhost:5173/`. Сборка и предварительный просмотр:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-The static output is `dist/`. The current configuration expects deployment at the website root.
+Статическая сборка находится в `dist/`. Текущая конфигурация рассчитана на размещение в корне сайта.
 
-## Testing
+## Проверка
 
 ```bash
 npm run lint:js
@@ -67,14 +69,14 @@ npm run format
 npm run build
 ```
 
-GitHub Actions runs the JavaScript and stylesheet linters and builds the site. There is no automated test suite. Browser checks cover loading the home page and About scaffold. The existing stylesheet linter reports warnings, and the formatting check still reports differences in the tutorial source.
+GitHub Actions запускает линтеры JavaScript и стилей, затем собирает сайт. Автоматизированных тестов нет. В браузере проверялись главная страница и заготовка About. Линтер стилей сообщает предупреждения, а проверка форматирования – различия в исходном учебном коде.
 
-## Rough edges
+## Ограничения
 
-- Recipes, authors, photographs, and other content are tutorial placeholders.
-- Recipes, Blog, and Contact navigation targets do not have implemented pages; About is a scaffold.
-- Recipe filtering, subscriptions, and other service-like controls are not backed by application logic or a server.
-- Formatting differences and stylesheet warnings remain in the original exercise code.
+- Рецепты, авторы, фотографии и другие материалы – учебные примеры.
+- Страницы Recipes, Blog и Contact не реализованы; About остаётся заготовкой.
+- Фильтры рецептов, подписка и другие элементы сервиса не связаны с прикладной логикой или сервером.
+- В исходном упражнении остаются различия форматирования и предупреждения линтера стилей.
 
 ---
 
